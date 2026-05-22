@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+data/*.csv
+data/*.parquet
+out/
+models/
+~/.cache/huggingface/
+.idea/
+.vscode/
